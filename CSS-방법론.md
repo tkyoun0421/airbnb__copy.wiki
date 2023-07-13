@@ -14,7 +14,7 @@ Modifier는 블럭과 엘리먼트의 속성을 의미합니다. 생긴게 조�
 > e.g 
 
 ```css
-.header-nav__text {
+.header-nav__red {
   color: red;
 }
 ```
